@@ -48,8 +48,6 @@ Country, Region, Industry, AI Adoption Rate, AI Investment, Jobs Created, Jobs D
 
 - Transformed and prepared data for analysis using Power Query.
 
-Add a separate section for **Industry AI Adoption** along with your other dashboard pages.
-
 ## **📊 Key KPIs**
 
 **1. Global AI Adoption**
@@ -100,5 +98,6 @@ Add a separate section for **Industry AI Adoption** along with your other dashbo
 - Employee reskilling helps workers adapt to AI technologies.
 - Different companies and industries experience different levels of AI impact.
 
-📝 Conclusion
+## 📝 Conclusion
+
 Through this project, we understand how AI is growing across the world and being used in different industries. We explored how AI supports businesses, creates new job opportunities, affects existing jobs, and encourages employees to learn new skills. Overall, this analysis gives us a better understanding of AI'
